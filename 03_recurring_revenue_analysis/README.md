@@ -24,15 +24,17 @@ Analyze monthly revenue dynamics, paying customer activity and observed payment 
 
 | Metric | Definition |
 |---|---|
-| MRR | Monthly recorded payment revenue, used as a recurring revenue proxy |
-| New MRR | Revenue from users in their first payment month |
+| Monthly Revenue | Total recorded monthly payment revenue |
+| Revenue from New Paying Users | Revenue from users in their first payment month |
 | Paid Users | Distinct paying users |
 | ARPPU | Monthly revenue divided by distinct paying users |
 | Observed Exits | Users whose last recorded payment falls in the month, excluding the final observation month |
-| Observed Exit Share | Observed exits divided by paying users in the same month |
+| Observed Customer Churn (%) | Observed exits divided by paying users in the same month |
 | Final-Month Revenue | Revenue from users in their last recorded payment month, excluding the final observation month |
-| Observed Customer Revenue | Average of user-level cumulative recorded revenue across underlying records |
-| Observed Payment Span | Rounded average of months between first and last recorded payments across underlying records |
+| Average Payment Duration (months) | Average observed interval between first and last payments |
+| Expansion / Contraction MRR | Monthly increases and decreases in recurring payment revenue from the source data |
+
+Observed churn is not confirmed subscription churn. Payment duration is limited by the observation window. Segment-level attribution of expansion and contraction requires validation.
 
 ### Findings and Business Applications
 
@@ -59,15 +61,17 @@ Analyze monthly revenue dynamics, paying customer activity and observed payment 
 
 | Метрика | Определение |
 |---|---|
-| MRR | Ежемесячная выручка по платежам как приближение регулярной выручки |
-| New MRR | Выручка пользователей в первом месяце оплаты |
+| Monthly Revenue | Общая выручка по платежам за месяц |
+| Revenue from New Paying Users | Выручка пользователей в первом месяце оплаты |
 | Paid Users | Уникальные платящие пользователи |
 | ARPPU | Выручка за месяц / количество платящих пользователей |
 | Observed Exits | Пользователи, последний зафиксированный платёж которых приходится на данный месяц, кроме последнего месяца наблюдения |
-| Observed Exit Share | Доля таких пользователей среди платящих пользователей текущего месяца |
+| Observed Customer Churn (%) | Доля таких пользователей среди платящих пользователей текущего месяца |
 | Final-Month Revenue | Выручка пользователей за их последний месяц оплаты, кроме последнего месяца наблюдения |
-| Observed Customer Revenue | Средняя накопленная выручка на уровне пользователя с усреднением по записям |
-| Observed Payment Span | Округлённая средняя разница в месяцах между первым и последним платежами с усреднением по записям |
+| Average Payment Duration (months) | Средний наблюдаемый интервал между первым и последним платежами |
+| Expansion / Contraction MRR | Помесячное увеличение и уменьшение регулярной выручки по исходным данным |
+
+Наблюдаемый отток не равнозначен подтверждённому оттоку подписчиков. Продолжительность платежей ограничена периодом наблюдения. Распределение Expansion и Contraction по сегментам требует проверки.
 
 ### Выводы и рекомендации
 
