@@ -53,10 +53,6 @@ Evaluate software revenue across geographic markets and products, monitor monthl
 - Assess further growth opportunities in the USA alongside customer acquisition costs and product profitability.
 - Monitor revenue, paying users and ARPPU together to evaluate the quality of growth.
 
-### Limitations
-
-Revenue figures and trends are based on the supplied dashboard. Market shares are calculated from the displayed regional totals. The currency is not specified on the dashboard. An independent reconciliation of underlying records was not performed. Revenue alone does not establish profitability, and the observed trends do not establish causation.
-
 ---
 
 ## RU — Описание проекта
@@ -103,10 +99,6 @@ Revenue figures and trends are based on the supplied dashboard. Market shares ar
 - Разрабатывать региональные коммерческие стратегии с учётом различий в структуре продуктовой выручки.
 - Оценить потенциал дальнейшего роста на рынке USA с учётом затрат на привлечение клиентов и прибыльности продуктов.
 - Контролировать выручку, количество платящих пользователей и ARPPU в комплексе для оценки качества роста.
-
-### Ограничения
-
-Показатели и динамика приведены по представленному дашборду. Доли рынков рассчитаны на основе отображаемых региональных сумм. Валюта на дашборде не указана. Независимая сверка исходных записей не проводилась. Выручка не характеризует прибыльность, а наблюдаемая динамика не доказывает причинно-следственные связи.
 
 ---
 
