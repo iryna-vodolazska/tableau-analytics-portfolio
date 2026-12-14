@@ -163,8 +163,6 @@ Core KPIs were independently recalculated using Python and compared with Tableau
 
 Таким образом, анализ аэропортов охватывает 229 359 записей о рейсах.
 
-Основные KPI независимо пересчитаны с использованием Python и сопоставлены с результатами Tableau. Работоспособность интерактивных фильтров и параметров проверена в Tableau.
-
 ### Интерактивный дашборд
 
 [Открыть проект в Tableau Public](https://public.tableau.com/app/profile/iryna.vodolazska/viz/AirlinesAirportsPerformance/Dashboard1)
