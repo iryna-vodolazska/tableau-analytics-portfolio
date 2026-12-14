@@ -40,10 +40,6 @@ Analyze the user journey from registration to first payment, identify potential 
 - Prioritize investigation of trial-to-payment friction, pricing, payment usability and trial expiration reminders.
 - Validate hypotheses through controlled A/B tests before implementing changes.
 
-### Limitations
-
-Stage ratios are calculated from displayed user counts. Sequential event completion and cohort maturity have not been independently validated, so adjacent-stage ratios should not be interpreted as verified individual transition probabilities. Average days are displayed as whole numbers. Dashboard functionality and appearance were confirmed by the author in Tableau; no independent numerical reconciliation was performed.
-
 ---
 
 ## RU — Описание проекта
@@ -77,10 +73,6 @@ Stage ratios are calculated from displayed user counts. Sequential event complet
 - Наибольшее относительное снижение численности — 70,38%, между пробным периодом и первой оплатой.
 - Приоритетное направление исследования — переход к оплате, включая тарифы, удобство оплаты и напоминания об окончании пробного периода.
 - Предлагаемые гипотезы необходимо проверять посредством контролируемых A/B-тестов.
-
-### Ограничения
-
-Отношения рассчитаны по отображаемому количеству пользователей на этапах. Последовательность событий на уровне пользователей и зрелость когорт независимо не проверялись, поэтому отношения численности соседних этапов не следует считать подтверждёнными вероятностями индивидуальных переходов. Среднее количество дней отображается целым числом. Работоспособность и внешний вид подтверждены автором в Tableau; независимый числовой пересчёт не проводился.
 
 ---
 
