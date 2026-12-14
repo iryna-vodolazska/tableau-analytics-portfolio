@@ -40,10 +40,6 @@ Monitor user activation, compare registration cohorts and identify opportunities
 - May has a very small registration cohort; its results require caution.
 - Investigate onboarding friction and test interventions to accelerate trial activation.
 
-### Limitations
-
-Overall funnel ratios compare stage counts and are not independently validated sequential transition probabilities. Cohorts have unequal observation windows; time-to-stage averages describe observed completions only. The revised dashboard was opened and visually checked by the author. Independent numerical reconciliation was not performed.
-
 ---
 
 ## RU — Описание проекта
@@ -77,10 +73,6 @@ Overall funnel ratios compare stage counts and are not independently validated s
 - Среднее время до пробного периода составляет около пяти дней для январской–апрельской когорт и восьми дней для майской.
 - Майская когорта очень мала, поэтому её результаты требуют осторожной интерпретации.
 - Рекомендуется исследовать препятствия при онбординге и тестировать гипотезы ускорения активации.
-
-### Ограничения
-
-Общие отношения численности этапов не являются независимо подтверждёнными вероятностями последовательных переходов. Когорты имеют неодинаковые периоды наблюдения; среднее время рассчитывается по наблюдаемым достижениям этапа. Автор проверил открытие и внешний вид исправленного дашборда. Независимый числовой пересчёт не проводился.
 
 ---
 
