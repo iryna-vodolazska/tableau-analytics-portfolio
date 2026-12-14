@@ -45,10 +45,6 @@ Analyze order-to-shipment lead times, compare shipping modes and identify geogra
 - Investigate regional differences while controlling for shipping mode and customer segment.
 - Monitor order-level lead times and compare them with documented service targets before assessing fulfillment efficiency.
 
-### Data Quality and Limitations
-
-Replacing COUNT with COUNTD avoids counting repeated order identifiers within each displayed group. Shipping time measures the interval before shipment, not delivery to the customer. Average shipping days remain weighted by source rows rather than equally by unique order. No independent reconciliation of source records or service-level compliance assessment was performed. Results are based on the final dashboard screenshot.
-
 ---
 
 ## RU — Описание проекта
@@ -88,9 +84,6 @@ Replacing COUNT with COUNTD avoids counting repeated order identifiers within ea
 - Рекомендуется исследовать региональные различия с учётом способов отправки и клиентских сегментов.
 - Для оценки эффективности исполнения заказов необходимо сопоставить сроки на уровне уникальных заказов с установленными нормативами обслуживания.
 
-### Качество данных и ограничения
-
-Замена COUNT на COUNTD исключает повторный подсчёт идентификаторов заказов внутри каждой отображаемой группы. Показатель характеризует время до отправки, а не до фактической доставки покупателю. Среднее время рассчитывается по строкам данных, а не с одинаковым весом каждого уникального заказа. Независимая сверка исходных записей и оценка соблюдения нормативов не проводились. Результаты приведены по финальному скриншоту дашборда.
 
 ---
 
