@@ -89,8 +89,6 @@ As a methodological decision within this educational project, these records were
 
 The airport analysis therefore covers 229,359 flight records.
 
-Core KPIs were independently recalculated using Python and compared with Tableau dashboard results. Interactive filters and parameters were tested in Tableau.
-
 ### Project Files
 
 - Tableau packaged workbook (.twbx)
