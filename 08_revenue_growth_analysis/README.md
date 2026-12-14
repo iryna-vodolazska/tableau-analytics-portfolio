@@ -32,9 +32,6 @@ Analyze revenue dynamics, market contribution, monetization of new paying users 
 - Track acquisition and repeat-payment revenue separately.
 - Compare cohorts at equal ages and supplement absolute revenue with normalized revenue retention metrics.
 
-### Methodology and limitations
-MoM growth is defined as (current monthly revenue − previous monthly revenue) / previous monthly revenue. Cohort age starts at zero in the first payment month. Unobserved future cohort periods are not zero revenue. Absolute cohort revenue is affected by cohort size and is not a customer retention rate. The findings are descriptive, not causal. Values are in the dataset's monetary units.
-
 ---
 
 ## Русский
@@ -65,5 +62,3 @@ MoM growth is defined as (current monthly revenue − previous monthly revenue) 
 - Раздельно отслеживать выручку новых и повторно платящих пользователей.
 - Сравнивать когорты одинакового возраста и дополнить анализ относительными показателями удержания выручки.
 
-### Методология и ограничения
-MoM Growth рассчитывается как отношение изменения месячной выручки к выручке предыдущего месяца. Для первого месяца сравнение отсутствует. Нулевой месяц когорты соответствует месяцу первого платежа. Будущие ненаблюдаемые периоды не интерпретируются как нулевая выручка. Абсолютная выручка зависит от размера когорты и не является показателем удержания пользователей. Выводы носят описательный характер. Значения представлены в денежных единицах исходных данных.
