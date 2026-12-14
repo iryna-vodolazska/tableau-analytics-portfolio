@@ -2,7 +2,7 @@
 
 **Tableau | Product Analytics | Revenue Analysis | Customer Retention**
 
-[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/iryna.vodolazska/viz/RecurringRevenueCustomerRetention/FP_2)
+[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/iryna.vodolazska/viz/RecurringRevenueCustomerRetentionAnalysis/FP_2)
 
 ## Dashboard Preview / Визуализация проекта
 
