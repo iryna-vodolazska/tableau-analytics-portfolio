@@ -41,10 +41,6 @@ Analyze monthly revenue dynamics, paying customer activity and observed payment 
 - ARPPU and paying user dynamics help distinguish changes in monetization from changes in customer activity.
 - Further analysis could investigate retention by cohort and customer segment and validate payment cessation against subscription status.
 
-### Limitations
-
-Observed exits are not confirmed subscription cancellations. The last observation month is excluded from exit metrics to reduce end-of-period bias. Observed Exit Share is not conventional customer churn rate, and final-month revenue is not confirmed lost recurring revenue. Observed customer revenue and payment span are historical, record-weighted measures rather than predictive LTV or unbiased customer-level lifetime estimates. Dashboard functionality was checked in Tableau; an independent numerical reconciliation was not performed.
-
 ---
 
 ## RU — Описание проекта
@@ -79,11 +75,6 @@ Observed exits are not confirmed subscription cancellations. The last observatio
 - Сопоставление новой выручки и выручки последнего месяца оплаты помогает выделить периоды для дополнительного анализа удержания.
 - Совместный анализ ARPPU и количества платящих пользователей помогает разделить изменения монетизации и клиентской активности.
 - Для дальнейшего исследования рекомендуется когортный анализ и проверка прекращения платежей по статусам подписок.
-
-### Ограничения
-
-Последний наблюдаемый платёж не подтверждает окончательный уход клиента. Последний месяц наблюдения исключён из метрик прекращения платежей. Observed Exit Share не является классическим Churn Rate, а Final-Month Revenue — подтверждённой потерей регулярной выручки. Накопленная выручка и период платежей являются историческими показателями, взвешенными по записям, а не прогнозным LTV или невзвешенными оценками на уровне клиентов.
-
 ---
 
 *Educational portfolio project by Iryna Vodolazska.*
