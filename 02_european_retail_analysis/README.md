@@ -2,7 +2,7 @@
 
 **Tableau | Business Intelligence | Retail Analytics | Order Analysis**
 
-[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/iryna.vodolazska/viz/EuropeanRetailSalesOrderPerformance/HighLevelDashboardEU)
+[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/iryna.vodolazska/viz/EuropeanRetailSalesOrderPerformance_/HighLevelDashboardEU)
 
 ## Dashboard Preview / Визуализация проекта
 
@@ -73,10 +73,6 @@ This educational project demonstrates dashboard design and exploratory retail an
 - Доля возвратов составляет 6,2%. Для выявления причин рекомендуется дополнительная сегментация возвратов.
 - Распределение стоимости заказов позволяет исследовать региональные различия и нетипично дорогие заказы.
 - Мониторинг времени до отправки совместно с объёмом заказов помогает оценивать операционную эффективность.
-
-### Ограничения
-
-Учебный проект демонстрирует навыки визуализации и исследовательского анализа данных. Показатели приведены по дашборду, независимый пересчёт не проводился. Взаимная исключительность региональных групп отдельно не подтверждена.
 
 ---
 
