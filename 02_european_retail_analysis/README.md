@@ -38,10 +38,6 @@ Monitor retail order performance, returns, average order value and dispatch time
 - Order value distributions support investigation of regional differences and unusually high-value orders.
 - Dispatch time can be monitored alongside order volumes to assess operational performance.
 
-### Scope and Limitations
-
-This educational project demonstrates dashboard design and exploratory retail analytics. Values are taken from the dashboard; no independent numerical audit was performed. Regional counts should not be assumed to be mutually exclusive without further validation.
-
 ---
 
 ## RU — Описание проекта
